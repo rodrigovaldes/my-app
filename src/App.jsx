@@ -5,6 +5,7 @@ import './App.css'
 
 function App() {
   const [count, setCount] = useState(0)
+  const [name, setName] = useState("FirstName")
 
   return (
     <>
@@ -17,10 +18,16 @@ function App() {
         </a>
       </div>
       <h1>Vite + React</h1>
+      <h1>Hello {name}!</h1>
       <div className="card">
         <button onClick={() => setCount((count) => count + 1)}>
           count is {count}
         </button>
+        <p>
+        <button onClick={() => setName("Grok")}>
+          Change name
+        </button>
+        </p>
         <p>
           Edit <code>src/App.jsx</code> and save to test HMR
         </p>
